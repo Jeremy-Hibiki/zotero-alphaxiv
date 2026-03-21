@@ -323,9 +323,9 @@ Zotero, ZoteroPane, Zotero_Tabs, window, document, rootURI, ztoolkit, addon;
 - Zotero 7 需要 createElement()/createElementNS() → createXULElement() 来表示其他的 XUL 元素，而 Zotero 6 并不支持 `createXULElement`. 类似于 React.createElement 的 API `createElement` 检测 namespace(xul/html/svg) 并且自动创建元素，返回元素为对应的 TypeScript 元素类型。
 
 ```ts
-createElement(document, "div"); // returns HTMLDivElement
-createElement(document, "hbox"); // returns XUL.Box
-createElement(document, "button", { namespace: "xul" }); // manually set namespace. returns XUL.Button
+createElement(document, 'div'); // returns HTMLDivElement
+createElement(document, 'hbox'); // returns XUL.Box
+createElement(document, 'button', { namespace: 'xul' }); // manually set namespace. returns XUL.Button
 ```
 
 ### 关于 Zotero API(About Zotero API)

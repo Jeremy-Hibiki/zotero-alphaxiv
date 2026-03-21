@@ -1,7 +1,8 @@
 {
   "recommendations": [
-    "dbaeumer.vscode-eslint",
-    "esbenp.prettier-vscode",
-    "macabeus.vscode-fluent"
+    "macabeus.vscode-fluent",
+    "VoidZero.vite-plus-extension-pack",
+    "oxc.oxc-vscode",
+    "vitest.explorer"
   ]
 }

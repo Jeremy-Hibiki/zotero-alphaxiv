@@ -328,9 +328,9 @@ Le modèle d'extension fournit de nouvelles API pour les extensions 'bootstrapp�
 - Zotero 7 requiert createElement()/createElementNS() → createXULElement() pour les éléments XUL restants, alors que Zotero 6 ne supporte pas `createXULElement`. L'API React.createElement-like `createElement` détecte l'espace de noms (xul/html/svg) et crée des éléments automatiquement, avec l'élément de retour dans le type d'élément TS correspondant.
 
 ```ts
-createElement(document, "div"); // returns HTMLDivElement
-createElement(document, "hbox"); // returns XUL.Box
-createElement(document, "button", { namespace: "xul" }); // manually set namespace. returns XUL.Button
+createElement(document, 'div'); // returns HTMLDivElement
+createElement(document, 'hbox'); // returns XUL.Box
+createElement(document, 'button', { namespace: 'xul' }); // manually set namespace. returns XUL.Button
 ```
 
 ### À propos de l'API Zotero

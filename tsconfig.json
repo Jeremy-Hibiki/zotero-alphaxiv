@@ -1,5 +1,8 @@
 {
-  "extends": "zotero-types/entries/sandbox/",
-  "include": ["src", "typings"],
+  "extends": "zotero-types/entries/sandbox",
+  "compilerOptions": {
+    "types": ["mocha", "zotero-types"]
+  },
+  "include": ["src", "test", "typings"],
   "exclude": ["build", "addon"]
 }
