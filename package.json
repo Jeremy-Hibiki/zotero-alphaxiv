@@ -31,21 +31,21 @@
     "prepare": "vp config"
   },
   "dependencies": {
-    "zotero-plugin-toolkit": "^5.1.2"
+    "zotero-plugin-toolkit": "^5.1.4"
   },
   "devDependencies": {
-    "@eslint-community/eslint-plugin-eslint-comments": "^4.7.1",
+    "@eslint-community/eslint-plugin-eslint-comments": "^4.7.2",
     "@types/chai": "^5.2.3",
     "@types/mocha": "^10.0.10",
     "@types/node": "^24.12.0",
     "chai": "^6.2.2",
-    "eslint-plugin-chai-friendly": "^1.1.1",
-    "eslint-plugin-mocha": "^11.2.0",
+    "eslint-plugin-chai-friendly": "^1.2.1",
+    "eslint-plugin-mocha": "^11.3.0",
     "eslint-plugin-unused-imports": "^4.4.1",
-    "mocha": "^11.7.5",
+    "mocha": "^11.7.6",
     "typescript": "^5.9.3",
     "vite-plus": "latest",
-    "zotero-plugin-scaffold": "^0.8.5",
+    "zotero-plugin-scaffold": "^0.8.6",
     "zotero-types": "^4.1.2"
   },
   "packageManager": "pnpm@10.32.1",
